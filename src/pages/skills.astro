@@ -6,12 +6,13 @@ const skills = [
     category: "Day-to-day",
     note: "What I work with most. Comfortable going deep here.",
     items: [
-      { name: "Java", note: "8 years" },
-      { name: "Kotlin", note: "3 years, current primary" },
-      { name: "Python", note: "1+ year, current primary" },
+      { name: "Java", note: "9 years" },
+      { name: "Kotlin", note: "4 years, current primary" },
+      { name: "Python", note: "2 years, current primary" },
       { name: "Spring Boot", note: "across every job" },
       { name: "AWS (EC2, S3, Lambda)", note: "" },
       { name: "Apache Kafka", note: "event design, consumer groups, DLTs" },
+      { name: "Solr / OpenSearch", note: "order search & migrations" },
       { name: "Databricks", note: "Medallion architecture, Spark pipelines" },
       { name: "Snowflake", note: "analytical + operational patterns" },
       { name: "PostgreSQL", note: "" },
@@ -35,8 +36,11 @@ const skills = [
     note: "The surrounding craft.",
     items: [
       { name: "TDD / JUnit / Mockito", note: "" },
-      { name: "CI/CD (Maven, GitHub Actions)", note: "" },
-      { name: "Splunk / Dynatrace", note: "observability in prod" },
+      { name: "CI/CD (Maven, GitHub Actions)", note: "workflow consolidation" },
+      { name: "Blue/Green deployments", note: "automated rollback" },
+      { name: "Docker", note: "" },
+      { name: "AI dev tooling", note: "agents.md, reusable skills" },
+      { name: "DataDog / Splunk / Dynatrace", note: "observability in prod" },
       { name: "SonarQube", note: "" },
       { name: "Git", note: "" },
       { name: "Agile / Scrum", note: "" },
@@ -50,10 +54,11 @@ const skills = [
       { name: "Event-driven architecture", note: "" },
       { name: "Microservices design", note: "" },
       { name: "Domain-driven design", note: "" },
+      { name: "Architecture Decision Records", note: "ADRs & design reviews" },
       { name: "Technical mentoring", note: "" },
       { name: "Cross-functional collaboration", note: "" },
       { name: "Production incident response", note: "" },
-      { name: "Knowledge sharing / documentation", note: "" },
+      { name: "Knowledge sharing / talks", note: "tech huddles & lightning talks" },
     ],
   },
 ];
@@ -163,9 +168,5 @@ const skills = [
   color: var(--ink-faint);
   font-family: var(--font-mono);
   text-align: right;
-}
-
-.languages {
-  padding-top: 2rem;
 }
 </style>

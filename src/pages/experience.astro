@@ -16,10 +16,16 @@ const jobs = [
           "Kafka event pipeline provides real-time order status to downstream systems: email notifications, mobile notifications, tracking, order displays across the platform. Designing for at-least-once delivery with idempotent consumers took a few iterations to get right.",
           "Spring Boot/Kotlin microservices feed Databricks and Snowflake pipelines for both operational and analytical use - two different read patterns with different freshness requirements.",
           "Led the Order Detail Experience project from design through production. Also owned HCP Vault Migration and a DBaaS migration, both with near-zero production impact.",
-          "Diagnosed and fixed a high-severity auth misconfiguration in production - shipped a targeted fix, wrote the postmortem, and turned it into a team learning session rather than a blame exercise.",
-          "Run architecture and engineering practice sessions for the team. Started as informal conversations, turned into something the team now expects.",
+          "Re-architected the searchable order republishing pipeline to eliminate load stalls during large backfills — publishing directly to Kafka, reading from a dedicated database replica to protect live traffic, tuning batch sizes from real measurements, and adding automatic recovery for stuck jobs.",
+          "Contributed to core Order domain ADRs (domain modeling, database selection, separating search from retrieval) and reviewed proposed search architectures against live services to surface missing write paths. Led the Order Search API upgrade to Solr 9 behind a feature toggle, resolving auth issues and validating traffic cutover in QA before pausing for an OpenSearch evaluation.",
+          "Added Blue/Green deployments with rollback for core order services, and led post-incident CI/CD cleanup after identifying fragmented rollback paths — consolidating workflows across repositories and removing roughly a third of workflow files.",
+          "Introduced repository-level AI guidance (agents.md and reusable skill files) so engineering tools understand team conventions automatically — adopted across multiple repos and teams. Shared the approach in a company-wide lightning talk (\"Stop Re-Explaining Your Stack\").",
+          "Built an automated daily alert summary bot in the team's alerts channel (born from an internal AI Day prototype), including maintenance-window handling to eliminate false alarms. Packaged the lessons into reusable skills and a data-asset onboarding guide adopted by another team.",
+          "Led the Customer Order booth at the company tech conference — coordinating cross-domain teams and explaining end-to-end order visibility to mixed technical and non-technical audiences. Also built a working prototype app in three days during an internal hackathon, owning core order data and project setup.",
+          "Diagnosed and fixed a high-severity auth misconfiguration in production — shipped a targeted fix, wrote the postmortem, and turned it into a team learning session rather than a blame exercise.",
+          "Run weekly team tech huddles, architecture reviews, and reliable on-call support — including catching and restoring a summary job that had been failing silently for a week.",
         ],
-        tags: ["Java", "Kotlin", "Spring Boot", "Python", "Kafka", "Databricks", "Snowflake", "SQL", "NoSQL", "AWS", "Docker", "DataDog"],
+        tags: ["Java", "Kotlin", "Spring Boot", "Python", "Kafka", "Solr", "OpenSearch", "Databricks", "Snowflake", "SQL", "NoSQL", "AWS", "Docker", "GitHub Actions", "DataDog", "AI Tooling"],
       },
       {
         title: "Software Engineer",
@@ -106,7 +112,7 @@ const jobs = [
       <h4>Career</h4>
       <h2>Where I've worked</h2>
       <hr class="divider" />
-      <p class="exp-hero__sub">Eight years across e-commerce, healthcare, and insurance. Most of it at scale, all of it in teams.</p>
+      <p class="exp-hero__sub">Nine years across e-commerce, healthcare, and insurance. Most of it at scale, all of it in teams.</p>
     </div>
   </section>
 

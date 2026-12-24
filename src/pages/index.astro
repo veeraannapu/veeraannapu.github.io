@@ -10,10 +10,10 @@ import Base from '../layouts/Base.astro';
       <h1>Veera<br/>Annapureddy</h1>
       <hr class="divider" />
       <p class="hero__lead">
-        I build backend systems that have to work - the kind where a bug at 2am means someone's order disappears or a notification never lands. Eight years in, I still find that genuinely interesting.
+        I build backend systems that have to work - the kind where a bug at 2am means someone's order disappears or a notification never lands. Nine years in, I still find that genuinely interesting.
       </p>
       <div class="hero__links">
-        <a href="/experience">See my work -</a>
+        <a href="/experience">See my work →</a>
         <a href="/contact" class="hero__links__secondary">Get in touch</a>
       </div>
     </div>
@@ -45,7 +45,7 @@ import Base from '../layouts/Base.astro';
 
       <div class="about__stats">
         <div class="stat">
-          <span class="stat__number">8+</span>
+          <span class="stat__number">9+</span>
           <span class="stat__label">Years building</span>
         </div>
         <div class="stat">
@@ -74,8 +74,8 @@ import Base from '../layouts/Base.astro';
         <div class="currently__item">
           <span class="currently__dot"></span>
           <div>
-            <strong>Mentoring &amp; knowledge sharing</strong>
-            <p>Running internal sessions on architecture and engineering practices with the team.</p>
+            <strong>AI-assisted engineering &amp; talks</strong>
+            <p>Building reusable agent guidance (agents.md, skills), automated alert summaries, and running weekly tech huddles &amp; lightning talks.</p>
           </div>
         </div>
         <div class="currently__item">
@@ -86,6 +86,36 @@ import Base from '../layouts/Base.astro';
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="writing-preview">
+    <div class="container">
+      <h4>Recent writing</h4>
+      <div class="posts">
+        <a href="/blog/db-migration-production-incident" class="post-card">
+          <div class="post-card__meta">
+            <span class="post-card__tag">Incident</span>
+            <span class="post-card__tag">Database</span>
+            <span class="post-card__tag">CI/CD</span>
+            <span class="post-card__date">July 2025</span>
+          </div>
+          <h3 class="post-card__title">What a Failed Database Migration Taught Me About Assumptions in Production</h3>
+          <p class="post-card__excerpt">A migration script that worked fine in every lower environment. A deployment that looked clean. And then, 30 minutes later, errors in prod.</p>
+          <span class="post-card__read">Read post →</span>
+        </a>
+        <a href="/blog/manual-approval-gate" class="post-card">
+          <div class="post-card__meta">
+            <span class="post-card__tag">CI/CD</span>
+            <span class="post-card__tag">Engineering Culture</span>
+            <span class="post-card__date">May 2025</span>
+          </div>
+          <h3 class="post-card__title">Why I Proposed Removing Our Manual Approval Gate</h3>
+          <p class="post-card__excerpt">Manual approval gates feel safe. They're usually not. After years of watching deployment delays compound into real production pain, I wrote a formal proposal to remove ours.</p>
+          <span class="post-card__read">Read post →</span>
+        </a>
+      </div>
+      <a href="/writing" class="all-posts-link">View all posts →</a>
     </div>
   </section>
 
